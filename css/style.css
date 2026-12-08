@@ -1,32 +1,83 @@
 /* Här skrivs all din CSS */
+*{
+    margin: 0;
+    padding: 0;
+
+
+}
+
 #wrapper{
     display: grid;
     height: 100vh;
+    width: 100vw;
     grid-template-areas: 
     'hd hd hd'
-    'si ma ma'
-    'si ma ma'
-    'fo fo fo'
+    'si s1 s2'
+    'si s3 s4'
+    'fo fo fo' ;
 
-
-
+    margin: 5px;
+    padding: 5px;
+    
+    
 }
 .header{
     grid-area: hd;
     background-color: rgba(244, 190, 50, 1);
+    border-radius: 10px 10px 10px 10px;
 }
 .aside{
     grid-area: si;
-    background-color: rgba(244, 190, 50, 1);
+    background-color: rgb(214, 169, 55);
+    border-radius: 10px 10px 10px 10px;
 
 }
-.main{
-    grid-area: ma;
+.sec1{
+    grid-area: s1;
+    background-color: rgb(237, 189, 67);
+    border-radius: 10px 10px 10px 10px;
+    margin: 5px;
+    
+
+}
+
+.sec2{
+    grid-area: s2;
+    background-color: rgb(240, 180, 26);
+    border-radius: 10px 10px 10px 10px;
+    margin: 5px;
+
+}
+.sec3{
+    grid-area: s3;
+    background-color: rgb(244, 212, 50);
+    border-radius: 10px 10px 10px 10px;
+    margin: 5px;
+
+}
+.sec4{
+    grid-area: s4;
     background-color: rgba(244, 190, 50, 1);
+    border-radius: 10px 10px 10px 10px;
+    margin: 5px;
 
 }
 .footer{
     grid-area: fo;
-    background-color: rgba(244, 190, 50, 1);
+    background-color: rgb(204, 167, 73);
+    border-radius: 10px 10px 10px 10px;
 
 }
+
+body {
+    background-color: rgb(50, 104, 244);
+
+
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
